@@ -39,6 +39,16 @@ GitHub also displays **Source code (zip)** and **Source code (tar.gz)** on the r
 3. Open HIDPilot and grant the Bluetooth permissions it requests.
 4. Follow the connection and pairing instructions shown in the app.
 
+## Community & Discussions
+
+Have a question, want to share your testing experience, or suggest an improvement? Join the HIDPilot community.
+
+- **[Join HIDPilot Discussions](https://github.com/hsino-crypto/HIDPilot/discussions)** — ask questions and exchange ideas.
+- **[Share a device compatibility test](https://github.com/hsino-crypto/HIDPilot/discussions/categories/show-and-tell)** — tell us which devices you tested and how they performed.
+
+مرحبًا بك في مجتمع HIDPilot! يمكنك طرح الأسئلة ومشاركة تجاربك واقتراح التحسينات.
+
+**ملاحظة:** استخدم GitHub Issues للإبلاغ عن الأعطال التقنية.
 ## Report a problem
 
 Found a connection issue, an unresponsive button, or another bug?
