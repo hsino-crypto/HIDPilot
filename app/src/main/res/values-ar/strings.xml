@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- اسم التطبيق -->
+    <string name="app_name">HIDPilot</string>
+    <string name="open">فتح</string>
+    <string name="close">إغلاق</string>
+    <string name="error">خطأ</string>
+    <string name="retry">إعادة المحاولة</string>
+
+    <!-- دعم Bluetooth -->
+    <string name="bluetooth_not_supported_message">جهازك لا يدعم تقنية Bluetooth.</string>
+
+    <!-- أذونات Bluetooth -->
+    <string name="permission">الإذن</string>
+    <string name="bluetooth_permission_not_granted">لم يتم منح الإذن</string>
+    <string name="bluetooth_permission_message">يجب السماح للتطبيق بالوصول إلى Bluetooth.</string>
+    <string name="bluetooth_permission_button">منح الإذن</string>
+    <string name="bluetooth_permission_denied_message">لقد رفضت السماح بالوصول إلى Bluetooth.</string>
+
+    <!-- تفعيل Bluetooth -->
+    <string name="activation">التفعيل</string>
+    <string name="bluetooth_disabled_info">Bluetooth متوقف</string>
+    <string name="bluetooth_disabled_message">يجب تشغيل Bluetooth على جهازك للاتصال بالجهاز البعيد.</string>
+    <string name="bluetooth_enabled_button">تشغيل Bluetooth</string>
+
+    <!-- الأجهزة المقترنة -->
+    <string name="devices">الأجهزة</string>
+    <string name="paired_devices">الأجهزة المقترنة</string>
+    <string name="unpair_device">إلغاء اقتران الجهاز</string>
+    <string name="unpair">إلغاء الاقتران</string>
+    <string name="unpair_device_warning_message">سيتم إلغاء اقتران هذا الجهاز بجهازك. هل تريد المتابعة؟</string>
+    <string name="unpair_device_successful">تم إلغاء اقتران الجهاز بنجاح.</string>
+    <string name="unpair_device_failure">تعذر إلغاء اقتران الجهاز.</string>
+    <string name="automatic_connect">الاتصال التلقائي</string>
+    <string name="enabled_automatic_connection_message">هل تريد الاتصال بهذا الجهاز تلقائيًا عند تشغيل التطبيق؟</string>
+    <string name="disabled_automatic_connection_message">هل تريد إيقاف الاتصال التلقائي؟</string>
+    <string name="automatic_shorten">تلقائي</string>
+    <string name="favorites">المفضلة</string>
+    <string name="add_to_favorites">إضافة إلى المفضلة</string>
+    <string name="remove_from_favorites">إزالة من المفضلة</string>
+    <string name="no_device_registered">لا يوجد جهاز مسجل على هذا الجهاز.</string>
+
+    <!-- إقران Bluetooth -->
+    <string name="pairing_a_device">إقران جهاز</string>
+    <string name="available_devices">الأجهزة المتاحة</string>
+    <string name="bluetooth_pairing_device_not_found">لم يتم العثور على أي جهاز.</string>
+    <string name="refresh">تحديث</string>
+
+    <!-- الإقران من الجهاز البعيد -->
+    <string name="pairing_from_the_remote_device">الإقران من الجهاز البعيد</string>
+    <string name="name_of_this_device">اسم هذا الجهاز: %1$s.</string>
+    <string name="pairing_from_a_remote_device_intro_title">دليل إقران جهاز باستخدام الجهاز البعيد</string>
+    <string name="pairing_from_a_remote_device_intro_content">قد تكون إمكانية اكتشاف Bluetooth معطلة في بعض الأجهزة، مما يمنع التطبيق من العثور عليها. يوضح لك هذا الدليل كيفية إقران الأجهزة مباشرةً من الجهاز البعيد.</string>
+    <string name="pairing_from_a_remote_device_step_1_title">1. تفعيل إمكانية اكتشاف Bluetooth</string>
+    <string name="pairing_from_a_remote_device_step_1_content_1">يجب أولاً تفعيل إمكانية اكتشاف هذا الجهاز عبر Bluetooth.</string>
+    <string name="pairing_from_a_remote_device_step_1_content_2">يجب أن يكون هذا الجهاز مرئيًا للأجهزة الأخرى بالاسم: %1$s.</string>
+    <string name="enabled_bluetooth_visibility">تم تفعيل إمكانية اكتشاف Bluetooth</string>
+    <string name="pairing_from_a_remote_device_step_2_title">2. إقران الجهازين</string>
+    <string name="pairing_from_a_remote_device_step_2_content_1">على الجهاز البعيد:</string>
+    <string name="pairing_from_a_remote_device_step_2_content_2">- افتح إعدادات Bluetooth.\n- اختر إقران جهاز جديد.\n- سيظهر الجهاز «%1$s» في قائمة الأجهزة المتاحة.\n- اختر الجهاز «%1$s» لبدء الاقتران.</string>
+    <string name="pairing_from_a_remote_device_step_2_content_3">سيظهر طلب تأكيد الاقتران على كلا الجهازين. وافق على الطلب على الجهازين لإكمال الاقتران عبر Bluetooth.</string>
+    <string name="pairing_from_a_remote_device_step_2_content_4">إذا لم يظهر طلب التأكيد، فأعد تشغيل Bluetooth على الجهاز البعيد وكرر الخطوات السابقة.</string>
+    <string name="pairing_from_a_remote_device_step_3_title">3. فصل الجهازين</string>
+    <string name="pairing_from_a_remote_device_step_3_content_1">إذا نجح الاقتران، فمن المفترض أن يتصل جهاز Android بالجهاز البعيد تلقائيًا. لكن هذا الاتصال لا يستخدم بروتوكول HID (جهاز الواجهة البشرية)، ولذلك لن يعمل جهاز التحكم. لحل هذه المشكلة:</string>
+    <string name="pairing_from_a_remote_device_step_3_content_2">- افتح إعدادات Bluetooth على جهازك.\n- افصل الجهاز البعيد يدويًا.</string>
+    <string name="open_bluetooth_settings">فتح إعدادات Bluetooth</string>
+    <string name="pairing_from_a_remote_device_step_4_title">4. الإنهاء</string>
+    <string name="pairing_from_a_remote_device_step_4_content">إذا أكملت الخطوات السابقة بنجاح وفصلت الجهازين، فاضغط على زر «%1$s». من المفترض أن يظهر الجهاز البعيد في قائمة الأجهزة المقترنة. اختره لإنشاء الاتصال باستخدام بروتوكول HID.</string>
+    <string name="done">تم</string>
+    <string name="unknown">غير معروف</string>
+
+    <!-- إدخال عنوان Bluetooth يدويًا -->
+    <string name="enter_bluetooth_address_manually">إدخال عنوان Bluetooth يدويًا</string>
+    <string name="bluetooth_address">عنوان Bluetooth</string>
+    <string name="bluetooth_address_prompt">أدخل عنوان Bluetooth للجهاز البعيد:</string>
+    <string name="bluetooth_address_wrong_format">تنسيق العنوان الذي أدخلته غير صحيح. يجب أن يتكون من 6 أزواج من الأحرف والأرقام بالنظام الست عشري.\nمثال: 00:1A:2B:3C:4D:5E.</string>
+
+    <!-- الاتصال عبر Bluetooth -->
+    <string name="connection">الاتصال</string>
+    <string name="bluetooth_device_connecting_message">جارٍ الاتصال بالجهاز «%1$s»…</string>
+    <string name="bluetooth_device_disconnecting_message">جارٍ قطع الاتصال بالجهاز «%1$s»…</string>
+    <string name="bluetooth_failed_to_register_app_message">تعذر تسجيل التطبيق. تأكد من عدم تشغيل خدمة Bluetooth أخرى في الخلفية. إذا استمر الخطأ، فربما توقفت عملية Bluetooth بشكل غير متوقع. لحل المشكلة، أوقف Bluetooth على جهازك ثم شغّله مرة أخرى.</string>
+    <string name="bluetooth_failed_to_connect_to_device">فشلت محاولة الاتصال بالجهاز البعيد.</string>
+    <string name="bluetooth_failed_try_again">يرجى المحاولة مرة أخرى.</string>
+
+    <!-- شاشة جهاز التحكم -->
+    <string name="remote">جهاز التحكم</string>
+    <string name="more">المزيد</string>
+    <string name="disconnect">قطع الاتصال</string>
+    <string name="direction_arrows">أسهم الاتجاهات</string>
+    <string name="more_buttons">أزرار إضافية</string>
+    <string name="customize_remote_buttons">تخصيص أزرار الشاشة الرئيسية</string>
+<string name="customize_remote_buttons_description">اختر الأزرار التي تريد إظهارها في شاشة التحكم الرئيسية.</string>
+<string name="buttons_on_main_screen">الأزرار في الشاشة الرئيسية</string>
+<string name="available_remote_buttons">الأزرار المتاحة للإضافة</string>
+<string name="reorder_remote_buttons_hint">اضغط مطولًا على مقبض الزر، ثم اسحبه لتغيير موضعه.</string>
+    <string name="restore_default_buttons">استعادة الأزرار الافتراضية</string>
+    <string name="remote_profile_basic">أساسي</string>
+    
+<string name="remote_profile_media">وسائط</string>
+<string name="remote_profile_simple">بسيط</string>
+    <string name="remote_profiles">أنماط أزرار التحكم</string>
+<string name="remote_profiles_description">اختر تخطيطًا للأزرار. يحتفظ كل نمط باختياراته وترتيب أزراره بشكل مستقل.</string>
+    
+    <!-- الأدوات المصغرة -->
+    <string name="connect">اتصال</string>
+    <string name="media_controls">عناصر التحكم بالوسائط</string>
+
+    <!-- الإعدادات -->
+    <string name="settings">الإعدادات</string>
+    <string name="appearance">المظهر</string>
+    <string name="theme">السمة</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_black">أسود خالص للسمة الداكنة</string>
+    <string name="theme_black_oled_info">يستهلك طاقة أقل على شاشات OLED</string>
+    <string name="dynamic_colors">الألوان الديناميكية</string>
+    <string name="full_screen">ملء الشاشة</string>
+    <string name="mouse_pointer_speed">سرعة مؤشر الماوس</string>
+    <string name="mouse_scroll_speed">سرعة التمرير</string>
+    <string name="invert_mouse_scrolling_direction">عكس اتجاه التمرير</string>
+    <string name="use_the_gyroscope_to_control_the_mouse">استخدام الجيروسكوب للتحكم بالماوس</string>
+    <string name="keyboard_and_input_field">لوحة المفاتيح وحقل الإدخال</string>
+    <string name="clear_input_field">مسح حقل الإدخال بعد إرسال النص</string>
+    <string name="integrate_advanced_keyboard_into_the_view">دمج لوحة المفاتيح المتقدمة في الواجهة</string>
+    <string name="user_interface">واجهة المستخدم</string>
+    <string name="use_minimalist_interface">استخدام الواجهة المبسطة</string>
+    <string name="use_mouse_navigation_by_default">استخدام التنقل بالماوس افتراضيًا</string>
+    <string name="minimalist_interface_info">لا تعرض أزرار قنوات التلفاز</string>
+    <string name="navigation_mode">وضع التنقل</string>
+    <string name="d_pad">أزرار الاتجاهات</string>
+    <string name="d_pad_description">التنقل باستخدام أزرار الاتجاهات</string>
+    <string name="touchpad">لوحة اللمس</string>
+    <string name="touchpad_description">التنقل باستخدام إيماءات اللمس</string>
+    <string name="use_enter_for_selection_title">استخدام زر Enter للتحديد</string>
+    <string name="use_enter_for_selection_summary">فعّل هذا الخيار فقط إذا كان زر التحديد لا يعمل.</string>
+    <string name="assign_action_volume_up_button">تعيين إجراء لزر رفع الصوت</string>
+    <string name="assign_action_volume_down_button">تعيين إجراء لزر خفض الصوت</string>
+    <string name="advanced_options">خيارات متقدمة</string>
+    <string name="setting_show_over_lock_screen_title">إظهار التطبيق فوق شاشة القفل</string>
+    <string name="setting_show_over_lock_screen_summary">يتيح الوصول إلى التطبيق دون الحاجة إلى إلغاء قفل الجهاز.</string>
+    <string name="show_remote_buttons_in_notification">إظهار أزرار التحكم في الإشعار</string>
+    <string name="hide_bluetooth_activation_button">إخفاء زر تفعيل Bluetooth عند تشغيل التطبيق</string>
+    <string name="about">حول التطبيق</string>
+    <string name="language">اللغة</string>
+    <string name="third_party_library">المكتبات مفتوحة المصدر والتراخيص</string>
+<string name="third_party_libraries_description">يستخدم التطبيق المكتبات مفتوحة المصدر التالية. يمكنك الاطلاع على الشيفرة المصدرية وترخيص كل مشروع.</string>
+    <string name="website">الموقع الإلكتروني</string>
+    <string name="source_code">الشيفرة المصدرية</string>
+    <string name="code_version">الإصدار %1$s</string>
+    <string name="default_option">افتراضي</string>
+
+    <!-- لوحة المفاتيح -->
+    <string name="keyboard">لوحة المفاتيح</string>
+    <string name="keyboard_language">لغة لوحة المفاتيح</string>
+    <string name="keyboard_language_info">تأكد من أن لغة لوحة المفاتيح المحددة تطابق اللغة المضبوطة على الجهاز البعيد.</string>
+    <string name="advanced_keyboard">لوحة المفاتيح المتقدمة</string>
+    <string name="keyboard_english_us">الإنجليزية (الولايات المتحدة)</string>
+    <string name="keyboard_english_uk">الإنجليزية (المملكة المتحدة)</string>
+    <string name="keyboard_spanish">الإسبانية</string>
+    <string name="keyboard_french">الفرنسية</string>
+    <string name="keyboard_german">الألمانية</string>
+    <string name="keyboard_russian">الروسية</string>
+    <string name="keyboard_czech">التشيكية</string>
+    <string name="keyboard_polish">البولندية</string>
+    <string name="keyboard_portuguese">البرتغالية</string>
+    <string name="keyboard_portuguese_br">البرتغالية (البرازيل)</string>
+    <string name="keyboard_greek">اليونانية</string>
+    <string name="keyboard_turkish">التركية</string>
+    <string name="keyboard_hebrew">العبرية</string>
+    <string name="keyboard_bulgarian">البلغارية</string>
+    <string name="keyboard_ukrainian">الأوكرانية</string>
+    <string name="keyboard_persian">الفارسية</string>
+    <string name="keyboard_arabic">العربية</string>
+    <string name="send">إرسال</string>
+    <string name="enter">Enter</string>
+    <string name="escape">Esc</string>
+    <string name="delete">حذف</string>
+    <string name="keyboard_tab">Tab</string>
+    <string name="space_bar">مسافة</string>
+    <string name="print_screen">لقطة الشاشة</string>
+    <string name="shift">Shift</string>
+    <string name="meta">Meta</string>
+    <string name="ctrl">Ctrl</string>
+    <string name="alt">Alt</string>
+    <string name="alt_gr">Alt Gr</string>
+    <string name="page_up">الصفحة السابقة</string>
+    <string name="page_down">الصفحة التالية</string>
+
+    <!-- أوصاف أزرار جهاز التحكم -->
+    <string name="pick">اختيار</string>
+    <string name="up">أعلى</string>
+    <string name="down">أسفل</string>
+    <string name="left">يسار</string>
+    <string name="right">يمين</string>
+    <string name="play_pause">تشغيل / إيقاف مؤقت</string>
+    <string name="play">تشغيل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="stop">إيقاف</string>
+    <string name="repeat">تكرار</string>
+    <string name="previous">السابق</string>
+    <string name="next">التالي</string>
+    <string name="previous_track">المسار السابق</string>
+    <string name="next_track">المسار التالي</string>
+    <string name="rewind">إرجاع</string>
+    <string name="forward">تقديم</string>
+    <string name="volume_up">رفع الصوت</string>
+    <string name="volume_down">خفض الصوت</string>
+    <string name="brightness_up">زيادة السطوع</string>
+    <string name="brightness_down">خفض السطوع</string>
+    <string name="mute">كتم الصوت</string>
+    <string name="home">الرئيسية</string>
+    <string name="back">رجوع</string>
+    <string name="standby">وضع الاستعداد</string>
+    <string name="next_channel">القناة التالية</string>
+    <string name="previous_channel">القناة السابقة</string>
+    <string name="power">الطاقة</string>
+    <string name="menu">القائمة</string>
+    <string name="closed_captions">الترجمة النصية</string>
+    <string name="screenshot">لقطة شاشة</string>
+    <string name="tv">التلفاز</string>
+    <string name="red_menu_button">أحمر</string>
+    <string name="green_menu_button">أخضر</string>
+    <string name="blue_menu_button">أزرق</string>
+    <string name="yellow_menu_button">أصفر</string>
+
+    <!-- الماوس -->
+    <string name="mouse">الماوس</string>
+    <string name="mouse_click_left">نقرة بالزر الأيسر</string>
+    <string name="mouse_click_right">نقرة بالزر الأيمن</string>
+    <string name="mouse_click_middle">نقرة بالزر الأوسط</string>
+    <string name="mouse_wheel_up">تمرير لأعلى</string>
+    <string name="mouse_wheel_down">تمرير لأسفل</string>
+    <string name="mouse_pad_tap">نقرة</string>
+
+    <!-- الإشعارات -->
+    <string name="notification_channel_name">اتصال Bluetooth HID</string>
+    <string name="connected_on">متصل بـ %1$s</string>
+    <string name="connected_off">لا توجد أجهزة متصلة</string>
+
+    <!-- رسائل المعلومات والمساعدة -->
+    <string name="information">معلومات</string>
+    <string name="help_info_message">إذا واجهت أي مشكلة، يُرجى مراجعة قسم المساعدة.</string>
+    <string name="help_info_hid_service_not_initialized_message">لم يتم تهيئة خدمة HID. يُرجى الرجوع إلى قسم المساعدة.</string>
+    <string name="help">المساعدة</string>
+    <string name="help_select_device_from_list">اختر الجهاز الذي تريد الاتصال به من قائمة الأجهزة المقترنة.</string>
+    <string name="help_missing_device_title">الجهاز غير موجود</string>
+    <string name="help_missing_device_message">إذا لم يظهر الجهاز البعيد في قائمة الأجهزة المقترنة، فأقرنه بالضغط على الأيقونة الموجودة في الشريط العلوي.</string>
+    <string name="help_device_failed_connection_title">تعذر الاتصال</string>
+    <string name="help_device_failed_connection_message_1">إذا تعذر عليك الاتصال بالجهاز البعيد، فتأكد من اتباع الإرشادات التالية:</string>
+    <string name="help_device_failed_connection_check_1">• تأكد من أن الجهاز البعيد يعمل بنظام Android أو Android TV.</string>
+    <string name="help_device_failed_connection_check_2">• تأكد من تفعيل Bluetooth على الجهاز البعيد.</string>
+    <string name="help_device_failed_connection_check_3">• تأكد من وجود الجهازين بالقرب من بعضهما.</string>
+    <string name="help_device_failed_connection_check_4">• حاول الاتصال عدة مرات.</string>
+    <string name="help_device_failed_connection_message_2">إذا استمرت المشكلة بعد إجراء هذه الفحوصات، فاتبع الخطوات التالية:</string>
+    <string name="help_device_failed_connection_check_5">• ألغِ اقتران الجهازين من الجهاز الحالي ومن الجهاز البعيد.</string>
+    <string name="help_device_failed_connection_check_6">• أعد إقران الجهازين بالضغط على الأيقونة الموجودة في الشريط العلوي.</string>
+    <string name="help_device_failed_connection_message_3">إذا استمرت المشكلة، فتأكد من أن مستشعر Bluetooth في أجهزتك يعمل بشكل سليم.</string>
+    <string name="help_paring_select_device_from_list">اختر الجهاز الذي تريد إقرانه من قائمة الأجهزة المتاحة.</string>
+    <string name="help_pairing_missing_device_message_1">إذا لم يظهر الجهاز الذي تريد إقرانه، فاتبع الإرشادات التالية:</string>
+    <string name="help_pairing_missing_device_check_2">• تأكد من تفعيل إمكانية اكتشاف الجهاز البعيد عبر Bluetooth.</string>
+    <string name="help_pairing_missing_device_check_location_for_android_11_or_less">• تأكد من تفعيل خدمات الموقع على جهازك.</string>
+    <string name="help_pairing_connection_initialization_error_message_1">إذا نجح إقران الجهازين، لكن ظهرت لك رسالة الخطأ «%1$s» أو «%2$s»:</string>
+    <string name="help_pairing_device_failed_connection_message_1">إذا نجح إقران الجهازين ولكن تعذر الاتصال بالجهاز البعيد، فاتبع الإرشادات التالية:</string>
+    <string name="help_remote_control_buttons_are_not_working_title">أزرار جهاز التحكم</string>
+    <string name="help_remote_control_buttons_are_not_working_message">إذا كانت لوحة المفاتيح أو الماوس أو بعض الأزرار لا تعمل، فاتبع الإرشادات التالية:</string>
+    <string name="help_remote_control_buttons_are_not_working_check_2">• افصل الاتصال بالجهاز البعيد.</string>
+    <string name="help_remote_control_buttons_are_not_working_check_3">• ألغِ اقتران الجهازين من هذا الجهاز ومن الجهاز البعيد.</string>
+    <string name="help_remote_control_buttons_are_not_working_check_4">• أعد إقران الجهازين باستخدام هذا التطبيق.</string>
+    <string name="help_remote_control_buttons_are_not_working_message_2">قد يستخدم كل تطبيق يعتمد بروتوكول HID ملف تعريف مختلفًا. إذا سبق لك إقران الجهازين باستخدام تطبيق آخر، فقد تحتاج إلى إلغاء الاقتران ثم إقرانهما مجددًا لإعادة ضبط ملف التعريف. من دون هذه الخطوة، قد لا تعمل الأزرار كما هو متوقع أو قد ترسل قيمًا غير صحيحة.</string>
+    <string name="help_keyboard_wrong_character_sent_message">إذا كانت الأحرف المرسلة غير صحيحة، فاضبط تخطيط لوحة المفاتيح الفعلية على الجهاز البعيد ليتوافق مع اللغة المحددة في إعدادات التطبيق.</string>
+    <string name="help_hid_service_not_initialized_title">لم تتم تهيئة خدمة HID</string>
+    <string name="help_hid_service_not_initialized_message_1">إذا ظهرت رسالة تفيد بأن خدمة HID لم تتم تهيئتها، فافتح خيارات المطوّر على جهازك وابحث عن خيار «Disable Bluetooth HID Device Profile» (تعطيل ملف تعريف جهاز Bluetooth HID):</string>
+    <string name="help_hid_service_not_initialized_message_2">• إذا كان هذا الخيار متاحًا، عطّله ثم أعد تشغيل جهازك. بعد إعادة التشغيل، من المفترض أن يعمل ملف تعريف HID بشكل طبيعي.</string>
+    <string name="help_hid_service_not_initialized_message_3">• إذا لم يكن هذا الخيار متاحًا، فقد لا يدعم جهازك ملف تعريف HID. في هذه الحالة، لن تتمكن من استخدام هذا التطبيق على هذا الجهاز.</string>
+
+</resources>

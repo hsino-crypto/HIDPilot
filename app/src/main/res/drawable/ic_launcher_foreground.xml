@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- HIDPilot: a modern TV screen with an H-shaped HID control mark. -->
+    <path
+        android:pathData="M25,19 H83 C86.31,19 89,21.69 89,25 V60 C89,63.31 86.31,66 83,66 H25 C21.69,66 19,63.31 19,60 V25 C19,21.69 21.69,19 25,19 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="@color/ic_launcher_foreground"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:pathData="M54,66 V76 M40,82 H68"
+        android:fillColor="#00000000"
+        android:strokeColor="@color/ic_launcher_foreground"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:pathData="M40,31 V54 M68,31 V54 M40,42.5 H68"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF35D0C1"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+</vector>
