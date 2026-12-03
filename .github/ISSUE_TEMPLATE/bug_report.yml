@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a problem with HIDPilot
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve HIDPilot.
+
+        Please write in English or Arabic. Do not include passwords, private keys, account details, or other sensitive information.
+  - type: input
+    id: app-version
+    attributes:
+      label: HIDPilot version
+      description: For example, 1.13.0
+      placeholder: 1.13.0
+    validations:
+      required: true
+  - type: input
+    id: phone-model
+    attributes:
+      label: Phone manufacturer and model
+      placeholder: For example, Samsung Galaxy ...
+    validations:
+      required: true
+  - type: input
+    id: android-version
+    attributes:
+      label: Android version
+      placeholder: For example, Android 10
+    validations:
+      required: true
+  - type: input
+    id: tv-model
+    attributes:
+      label: TV or streaming-device manufacturer and model
+      placeholder: For example, Sony Android TV ...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem you experienced.
+      placeholder: Explain what did not work.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that lead to the problem.
+      placeholder: |
+        1. Open HIDPilot
+        2. Connect to the TV
+        3. Tap ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: Describe the expected result.
+    validations:
+      required: false
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Add any other useful details. You may attach a screenshot if it helps; hide personal information first.
+    validations:
+      required: false
